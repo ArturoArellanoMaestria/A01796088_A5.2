@@ -1,0 +1,53 @@
+SALES COMPUTATION RESULTS
+-------------------------
+Price catalogue: C:\Users\HUAWEI\OneDrive\Documentos\A01796088_Actividad 5.2\A01796088_A5.2\tests\TC1.ProductList.json
+Sales record:    C:\Users\HUAWEI\OneDrive\Documentos\A01796088_Actividad 5.2\A01796088_A5.2\tests\TC1.Sales.json
+
+Total: 2481.86
+
+Processing summary:
+- Sales records read:     46
+- Sales lines used:       46
+- Sales lines skipped:    0
+- Unknown products:       0
+- Invalid records:        0
+
+Elapsed time: 0.000613 seconds
+
+
+============================================================
+
+SALES COMPUTATION RESULTS
+-------------------------
+Price catalogue: C:\Users\HUAWEI\OneDrive\Documentos\A01796088_Actividad 5.2\A01796088_A5.2\tests\TC1.ProductList.json
+Sales record:    C:\Users\HUAWEI\OneDrive\Documentos\A01796088_Actividad 5.2\A01796088_A5.2\tests\TC2.Sales.json
+
+Total: 166568.23
+
+Processing summary:
+- Sales records read:     46
+- Sales lines used:       46
+- Sales lines skipped:    0
+- Unknown products:       0
+- Invalid records:        0
+
+Elapsed time: 0.001032 seconds
+
+
+============================================================
+
+SALES COMPUTATION RESULTS
+-------------------------
+Price catalogue: C:\Users\HUAWEI\OneDrive\Documentos\A01796088_Actividad 5.2\A01796088_A5.2\tests\TC1.ProductList.json
+Sales record:    C:\Users\HUAWEI\OneDrive\Documentos\A01796088_Actividad 5.2\A01796088_A5.2\tests\TC3.Sales.json
+
+Total: 165235.37
+
+Processing summary:
+- Sales records read:     46
+- Sales lines used:       44
+- Sales lines skipped:    2
+- Unknown products:       2
+- Invalid records:        0
+
+Elapsed time: 0.001288 seconds
